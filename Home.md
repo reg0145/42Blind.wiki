@@ -12,5 +12,5 @@
 # 백엔드
 # 참고자료
 <li> <a href="https://okdevtv.com/mib/devprocess">개발 프로젝트 진행 순서</a></li>
-<li> <a href="https://gist.github.com/ihoneymon/652be052a0727ad59601"> 마크다운 사욥버</a></li>
+<li> <a href="https://gist.github.com/ihoneymon/652be052a0727ad59601"> 마크다운 사용법</a></li>
 
