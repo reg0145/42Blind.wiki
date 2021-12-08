@@ -10,5 +10,8 @@
 # 기술스택
 # 프론트
 # 백엔드
-개발 프로젝트 진행 순서
-https://okdevtv.com/mib/devprocess
+# 참고자료
+<li> <link a herf="https://okdevtv.com/mib/devprocess">개발 프로젝트 진행 순서</li>
+
+
+https://gist.github.com/ihoneymon/652be052a0727ad59601
