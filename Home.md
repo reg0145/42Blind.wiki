@@ -4,7 +4,7 @@
 # 회의록
 |날 짜|회 차|
 |------|---|
-|21.12.09(목)| <a href="https://github.com/reg0145/42Blind/wiki/21.12.09(%EB%AA%A9)-%EC%A0%9C-1%ED%9A%8C-%ED%9A%8C%EC%9D%98%EB%A1%9D">제 1회</a>|
+|21.12.09(목)| <a href="https://github.com/reg0145/42Blind/wiki/21.12.09(%EB%AA%A9)-%ED%9A%8C%EC%9D%98%EB%A1%9D-%EC%A0%9C-1%ED%9A%8C">제 1회</a>|
 # 시나리오
 # 화면 설계
 # 데이터 설계
