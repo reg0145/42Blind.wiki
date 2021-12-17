@@ -8,8 +8,7 @@
 # 시나리오
 # 화면 설계
 # 데이터 설계
-Oauth로 로그인 과정 구현</b>
-https://drive.google.com/file/d/1lr79IfLlWuW8rv8i4-KBEOZ7UIV5x_va/view?usp=sharing
+Oauth로 로그인 과정 구현 - https://drive.google.com/file/d/1lr79IfLlWuW8rv8i4-KBEOZ7UIV5x_va/view?usp=sharing
 # 기술스택
 # 프론트
 # 백엔드
