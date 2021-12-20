@@ -10,7 +10,7 @@
 # 화면 설계
 - <a href="https://www.figma.com/file/SSYkA2SFuFR9vsbMnWToA3/Untitled?node-id=0%3A1">화면 흐름도</a>
 # 데이터 설계
-# 기능명세서
+# 기능 명세서
 - <a href="https://drive.google.com/file/d/1lr79IfLlWuW8rv8i4-KBEOZ7UIV5x_va/view?usp=sharing">Oauth 로그인 과정</a>
 # 기술스택
 # 프론트
