@@ -13,7 +13,7 @@
 # 기능 명세서
 - <a href="https://drive.google.com/file/d/1lr79IfLlWuW8rv8i4-KBEOZ7UIV5x_va/view?usp=sharing">Oauth 로그인 과정</a>
 # 기술스택
-나중
+나중에
 # 프론트
 # 백엔드
 # 이슈템플릿
