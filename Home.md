@@ -8,6 +8,8 @@
 |21.12.22(수)| <a href="https://github.com/reg0145/42Blind/wiki/21.12.22(%EC%88%98)-%ED%9A%8C%EC%9D%98%EB%A1%9D-%EC%A0%9C-2%ED%9A%8C">제 2회</a>|
 # 시나리오
 # 화면 설계
+- 화면 흐름도
+https://www.figma.com/file/SSYkA2SFuFR9vsbMnWToA3/Untitled?node-id=0%3A1
 # 데이터 설계
 - Oauth로 로그인하는 과정 설계 - https://drive.google.com/file/d/1lr79IfLlWuW8rv8i4-KBEOZ7UIV5x_va/view?usp=sharing
 # 기술스택
