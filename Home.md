@@ -10,10 +10,9 @@
 # 화면 설계
 - <a href="https://www.figma.com/file/M08ziy1H5bKuj0nHcpTq0U/Blind-WebComunity?node-id=0%3A1">화면 설계도</a>
 - <a href="https://www.figma.com/file/SSYkA2SFuFR9vsbMnWToA3/Untitled?node-id=0%3A1">화면 페이지 흐름도</a>
-# 데이터 설계
-# 기능 명세서
 - <a href="https://www.figma.com/file/bJQW98BhEyprFfmf6KDfc6/Untitled"> 블라인드 게시판 데이터 흐름 </a>
 - <a href="https://drive.google.com/file/d/1lr79IfLlWuW8rv8i4-KBEOZ7UIV5x_va/view?usp=sharing">Oauth 로그인 과정</a>
+# 데이터 설계
 # 기술스택
 나중에
 # 프론트
