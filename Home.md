@@ -21,8 +21,8 @@
 # 이슈템플릿
 # 참고자료
 [링크이름](https://xxx.com/xxx){:target="_blank"}
-[개발 프로젝트 진행 순서](https://okdevtv.com/mib/devprocess){:target="_blank"}
-<li> <a href="https://okdevtv.com/mib/devprocess" target="_blank">개발 프로젝트 진행 순서</a></li>
-<li> <a href="https://gist.github.com/ihoneymon/652be052a0727ad59601" target="_blank"> 마크다운 사용법</a></li>
-<li> <a href="https://opentutorials.org/course/3405/22007" target="_blank"> oauth란 무엇일까? </a></li>
+
+- <a href="https://okdevtv.com/mib/devprocess" target="_blank">개발 프로젝트 진행 순서</a>
+- <a href="https://gist.github.com/ihoneymon/652be052a0727ad59601" target="_blank"> 마크다운 사용법</a>
+- <a href="https://opentutorials.org/course/3405/22007" target="_blank"> oauth란 무엇일까? </a>
 
